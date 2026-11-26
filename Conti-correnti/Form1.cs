@@ -16,13 +16,11 @@ namespace Conti_correnti
         {
             InitializeComponent();
         }
-
+        string[] nome = new string[] { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
+        int[] numero = new int[] { 11264, 99780, 00342, 03419, 34562, 09887, 02341 };
+        int[] saldo = new int[] { 11534, -2345, 3451, 127, 45673, -13, 3452 };
         private void button1_Click(object sender, EventArgs e)
         {
-            string[] nome = new string [] { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna" , "Zeri Giulio" , "Botti Maria" };
-            int[] numero = new int[] { 11264, 99780, 00342, 03419, 34562, 09887, 02341 };
-            int[] saldo = new int[] { 11534, -2345, 3451, 127, 45673, -13, 3452 };
-
             lst_n1.Items.Clear();
 
             for (int i = 0; i < nome.Length; i++)
@@ -42,6 +40,53 @@ namespace Conti_correnti
             for (int i = 0; i < saldo.Length; i++)
             {
                 lst_n3.Items.Add(saldo[i]);
+            }
+        }
+        internal static class Program
+        {
+            [STAThread]
+            static void Main()
+            {
+                Application.EnableVisualStyles();
+                Application.SetCompatibleTextRenderingDefault(false);
+                Application.Run(new Form1());
+            }
+        }
+
+        private void btn_invio2_Click(object sender, EventArgs e)
+        {
+            int nConto = Convert.ToInt32(txt_n1.Text);
+            bool trovato = false;
+
+            for (int i = 0; i < numero.Length; i++)
+            {
+                if (numero[i] == nConto)
+                {
+                    lbl_risultato1.Text = (nome[i] + "\n " + saldo[i]);
+                    trovato = true;
+                }
+            }
+            if (trovato == false)
+            {
+                MessageBox.Show("Numero di conto inesistente");
+            }
+        }
+        private void btn_invio3_Click(object sender, EventArgs e)
+        {
+            string nCognome=txt_n2.Text;
+            bool trovato = false;
+
+            for (int i = 0; i < nome.Length; i++)
+            {
+                if (nome[i] == nCognome)
+                {
+                    lbl_risultato2.Text = (numero[i] + "\n " + saldo[i]);
+                    trovato = true;
+                }
+            }
+            if (trovato == false)
+            {
+                MessageBox.Show("Numero di conto inesistente");
             }
         }
     }
