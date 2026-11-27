@@ -89,5 +89,38 @@ namespace Conti_correnti
                 MessageBox.Show("Numero di conto inesistente");
             }
         }
+
+        private void btn_invio4_Click(object sender, EventArgs e)
+        {
+            string nomi="";
+
+            for (int i = 0; i < nome.Length; i++)
+            {
+                if (saldo[i] < 0)
+                {            
+                        nomi=nomi + nome[i]+ "\n";                
+                }
+            }
+            lbl_risultato3.Text = nomi;
+        }
+
+        private void btn_invio5_Click(object sender, EventArgs e)
+        {
+            string nCognome="";
+            int massimo=0;
+            for (int i = 0; i < nome.Length; i++)
+            {
+                if (i == 0)
+                {
+                    massimo = saldo[i] ;
+                    nCognome = nome[i];
+                }else if (saldo[i]>massimo)
+                {
+                    massimo = saldo[i];
+                    nCognome= nome[i];
+                }
+            }
+            lbl_risultato4.Text = nCognome+Convert.ToChar(massimo);
+        }
     }
 }

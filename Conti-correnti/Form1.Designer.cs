@@ -171,7 +171,7 @@
             // btn_invio2
             // 
             this.btn_invio2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_invio2.Location = new System.Drawing.Point(-2, 353);
+            this.btn_invio2.Location = new System.Drawing.Point(-2, 378);
             this.btn_invio2.Name = "btn_invio2";
             this.btn_invio2.Size = new System.Drawing.Size(122, 23);
             this.btn_invio2.TabIndex = 8;
@@ -182,7 +182,7 @@
             // btn_invio3
             // 
             this.btn_invio3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_invio3.Location = new System.Drawing.Point(139, 353);
+            this.btn_invio3.Location = new System.Drawing.Point(139, 378);
             this.btn_invio3.Name = "btn_invio3";
             this.btn_invio3.Size = new System.Drawing.Size(117, 23);
             this.btn_invio3.TabIndex = 12;
@@ -208,27 +208,29 @@
             // btn_invio4
             // 
             this.btn_invio4.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_invio4.Location = new System.Drawing.Point(272, 353);
+            this.btn_invio4.Location = new System.Drawing.Point(277, 378);
             this.btn_invio4.Name = "btn_invio4";
             this.btn_invio4.Size = new System.Drawing.Size(100, 23);
             this.btn_invio4.TabIndex = 16;
             this.btn_invio4.Text = "Invio";
             this.btn_invio4.UseVisualStyleBackColor = true;
+            this.btn_invio4.Click += new System.EventHandler(this.btn_invio4_Click);
             // 
             // btn_invio5
             // 
             this.btn_invio5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_invio5.Location = new System.Drawing.Point(418, 353);
+            this.btn_invio5.Location = new System.Drawing.Point(418, 378);
             this.btn_invio5.Name = "btn_invio5";
             this.btn_invio5.Size = new System.Drawing.Size(100, 23);
             this.btn_invio5.TabIndex = 20;
             this.btn_invio5.Text = "Invio";
             this.btn_invio5.UseVisualStyleBackColor = true;
+            this.btn_invio5.Click += new System.EventHandler(this.btn_invio5_Click);
             // 
             // btn_invio6
             // 
             this.btn_invio6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_invio6.Location = new System.Drawing.Point(574, 353);
+            this.btn_invio6.Location = new System.Drawing.Point(574, 378);
             this.btn_invio6.Name = "btn_invio6";
             this.btn_invio6.Size = new System.Drawing.Size(100, 23);
             this.btn_invio6.TabIndex = 24;
@@ -309,7 +311,7 @@
             // 
             this.lbl_risultato1.AutoSize = true;
             this.lbl_risultato1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_risultato1.Location = new System.Drawing.Point(5, 316);
+            this.lbl_risultato1.Location = new System.Drawing.Point(5, 331);
             this.lbl_risultato1.Name = "lbl_risultato1";
             this.lbl_risultato1.Size = new System.Drawing.Size(64, 16);
             this.lbl_risultato1.TabIndex = 37;
@@ -319,7 +321,7 @@
             // 
             this.lbl_risultato2.AutoSize = true;
             this.lbl_risultato2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_risultato2.Location = new System.Drawing.Point(143, 316);
+            this.lbl_risultato2.Location = new System.Drawing.Point(143, 331);
             this.lbl_risultato2.Name = "lbl_risultato2";
             this.lbl_risultato2.Size = new System.Drawing.Size(64, 16);
             this.lbl_risultato2.TabIndex = 44;
@@ -329,7 +331,7 @@
             // 
             this.lbl_risultato3.AutoSize = true;
             this.lbl_risultato3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_risultato3.Location = new System.Drawing.Point(283, 316);
+            this.lbl_risultato3.Location = new System.Drawing.Point(283, 331);
             this.lbl_risultato3.Name = "lbl_risultato3";
             this.lbl_risultato3.Size = new System.Drawing.Size(64, 16);
             this.lbl_risultato3.TabIndex = 45;
@@ -339,7 +341,7 @@
             // 
             this.lbl_risultato4.AutoSize = true;
             this.lbl_risultato4.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_risultato4.Location = new System.Drawing.Point(415, 316);
+            this.lbl_risultato4.Location = new System.Drawing.Point(415, 331);
             this.lbl_risultato4.Name = "lbl_risultato4";
             this.lbl_risultato4.Size = new System.Drawing.Size(64, 16);
             this.lbl_risultato4.TabIndex = 46;
@@ -349,7 +351,7 @@
             // 
             this.lbl_risultato5.AutoSize = true;
             this.lbl_risultato5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_risultato5.Location = new System.Drawing.Point(571, 316);
+            this.lbl_risultato5.Location = new System.Drawing.Point(571, 331);
             this.lbl_risultato5.Name = "lbl_risultato5";
             this.lbl_risultato5.Size = new System.Drawing.Size(64, 16);
             this.lbl_risultato5.TabIndex = 47;
@@ -770,8 +772,8 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoValidate = System.Windows.Forms.AutoValidate.EnablePreventFocusChange;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.ClientSize = new System.Drawing.Size(710, 398);
+            this.BackColor = System.Drawing.SystemColors.ActiveBorder;
+            this.ClientSize = new System.Drawing.Size(710, 416);
             this.Controls.Add(this.label48);
             this.Controls.Add(this.label49);
             this.Controls.Add(this.label50);
