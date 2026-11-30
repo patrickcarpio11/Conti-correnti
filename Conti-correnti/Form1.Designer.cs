@@ -162,7 +162,7 @@
             this.lbl_n1.BackColor = System.Drawing.Color.Transparent;
             this.lbl_n1.Cursor = System.Windows.Forms.Cursors.Default;
             this.lbl_n1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_n1.Location = new System.Drawing.Point(5, 222);
+            this.lbl_n1.Location = new System.Drawing.Point(-5, 221);
             this.lbl_n1.Name = "lbl_n1";
             this.lbl_n1.Size = new System.Drawing.Size(125, 60);
             this.lbl_n1.TabIndex = 6;
@@ -236,6 +236,7 @@
             this.btn_invio6.TabIndex = 24;
             this.btn_invio6.Text = "Invio";
             this.btn_invio6.UseVisualStyleBackColor = true;
+            this.btn_invio6.Click += new System.EventHandler(this.btn_invio6_Click);
             // 
             // label2
             // 

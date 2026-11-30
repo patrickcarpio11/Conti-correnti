@@ -120,7 +120,19 @@ namespace Conti_correnti
                     nCognome= nome[i];
                 }
             }
-            lbl_risultato4.Text = nCognome+Convert.ToChar(massimo);
+            lbl_risultato4.Text = nCognome + "\n" + Convert.ToString(massimo);
         }
+        private void btn_invio6_Click(object sender, EventArgs e)
+        {
+
+            int media, somma = 0;
+            for (int i = 0; i < saldo.Length; i++)
+            {
+                somma = somma + saldo[i];
+            }
+            media = somma / saldo.Length;
+            lbl_risultato5.Text =Convert.ToString(media);
+        }
+
     }
 }
