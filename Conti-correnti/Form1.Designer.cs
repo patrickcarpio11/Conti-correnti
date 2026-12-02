@@ -95,12 +95,23 @@
             this.label54 = new System.Windows.Forms.Label();
             this.label55 = new System.Windows.Forms.Label();
             this.label56 = new System.Windows.Forms.Label();
+            this.lbl_risultato6 = new System.Windows.Forms.Label();
+            this.label60 = new System.Windows.Forms.Label();
+            this.btn_invio7 = new System.Windows.Forms.Button();
+            this.label7 = new System.Windows.Forms.Label();
+            this.label11 = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
+            this.label18 = new System.Windows.Forms.Label();
+            this.label19 = new System.Windows.Forms.Label();
+            this.label20 = new System.Windows.Forms.Label();
+            this.label57 = new System.Windows.Forms.Label();
+            this.label58 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // btn_invio1
             // 
             this.btn_invio1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_invio1.Location = new System.Drawing.Point(288, 190);
+            this.btn_invio1.Location = new System.Drawing.Point(361, 183);
             this.btn_invio1.Name = "btn_invio1";
             this.btn_invio1.Size = new System.Drawing.Size(139, 23);
             this.btn_invio1.TabIndex = 0;
@@ -113,9 +124,9 @@
             this.lst_n1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lst_n1.FormattingEnabled = true;
             this.lst_n1.ItemHeight = 16;
-            this.lst_n1.Location = new System.Drawing.Point(12, 52);
+            this.lst_n1.Location = new System.Drawing.Point(31, 52);
             this.lst_n1.Name = "lst_n1";
-            this.lst_n1.Size = new System.Drawing.Size(139, 116);
+            this.lst_n1.Size = new System.Drawing.Size(201, 116);
             this.lst_n1.TabIndex = 1;
             // 
             // lst_n2
@@ -124,9 +135,9 @@
             this.lst_n2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lst_n2.FormattingEnabled = true;
             this.lst_n2.ItemHeight = 16;
-            this.lst_n2.Location = new System.Drawing.Point(286, 52);
+            this.lst_n2.Location = new System.Drawing.Point(338, 52);
             this.lst_n2.Name = "lst_n2";
-            this.lst_n2.Size = new System.Drawing.Size(139, 116);
+            this.lst_n2.Size = new System.Drawing.Size(195, 116);
             this.lst_n2.TabIndex = 2;
             // 
             // lst_n3
@@ -134,16 +145,16 @@
             this.lst_n3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lst_n3.FormattingEnabled = true;
             this.lst_n3.ItemHeight = 16;
-            this.lst_n3.Location = new System.Drawing.Point(545, 52);
+            this.lst_n3.Location = new System.Drawing.Point(634, 52);
             this.lst_n3.Name = "lst_n3";
-            this.lst_n3.Size = new System.Drawing.Size(139, 116);
+            this.lst_n3.Size = new System.Drawing.Size(196, 116);
             this.lst_n3.TabIndex = 3;
             // 
             // label1
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(283, -4);
+            this.label1.Location = new System.Drawing.Point(356, 4);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(158, 25);
             this.label1.TabIndex = 4;
@@ -171,7 +182,7 @@
             // btn_invio2
             // 
             this.btn_invio2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_invio2.Location = new System.Drawing.Point(-2, 378);
+            this.btn_invio2.Location = new System.Drawing.Point(-2, 424);
             this.btn_invio2.Name = "btn_invio2";
             this.btn_invio2.Size = new System.Drawing.Size(122, 23);
             this.btn_invio2.TabIndex = 8;
@@ -182,9 +193,9 @@
             // btn_invio3
             // 
             this.btn_invio3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_invio3.Location = new System.Drawing.Point(139, 378);
+            this.btn_invio3.Location = new System.Drawing.Point(139, 423);
             this.btn_invio3.Name = "btn_invio3";
-            this.btn_invio3.Size = new System.Drawing.Size(117, 23);
+            this.btn_invio3.Size = new System.Drawing.Size(122, 23);
             this.btn_invio3.TabIndex = 12;
             this.btn_invio3.Text = "Invio";
             this.btn_invio3.UseVisualStyleBackColor = true;
@@ -208,9 +219,9 @@
             // btn_invio4
             // 
             this.btn_invio4.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_invio4.Location = new System.Drawing.Point(277, 378);
+            this.btn_invio4.Location = new System.Drawing.Point(271, 424);
             this.btn_invio4.Name = "btn_invio4";
-            this.btn_invio4.Size = new System.Drawing.Size(100, 23);
+            this.btn_invio4.Size = new System.Drawing.Size(122, 23);
             this.btn_invio4.TabIndex = 16;
             this.btn_invio4.Text = "Invio";
             this.btn_invio4.UseVisualStyleBackColor = true;
@@ -219,9 +230,9 @@
             // btn_invio5
             // 
             this.btn_invio5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_invio5.Location = new System.Drawing.Point(418, 378);
+            this.btn_invio5.Location = new System.Drawing.Point(411, 424);
             this.btn_invio5.Name = "btn_invio5";
-            this.btn_invio5.Size = new System.Drawing.Size(100, 23);
+            this.btn_invio5.Size = new System.Drawing.Size(122, 23);
             this.btn_invio5.TabIndex = 20;
             this.btn_invio5.Text = "Invio";
             this.btn_invio5.UseVisualStyleBackColor = true;
@@ -230,9 +241,9 @@
             // btn_invio6
             // 
             this.btn_invio6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_invio6.Location = new System.Drawing.Point(574, 378);
+            this.btn_invio6.Location = new System.Drawing.Point(559, 420);
             this.btn_invio6.Name = "btn_invio6";
-            this.btn_invio6.Size = new System.Drawing.Size(100, 23);
+            this.btn_invio6.Size = new System.Drawing.Size(122, 23);
             this.btn_invio6.TabIndex = 24;
             this.btn_invio6.Text = "Invio";
             this.btn_invio6.UseVisualStyleBackColor = true;
@@ -272,7 +283,7 @@
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(571, 274);
+            this.label6.Location = new System.Drawing.Point(565, 274);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(106, 15);
             this.label6.TabIndex = 32;
@@ -282,7 +293,7 @@
             // 
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.Location = new System.Drawing.Point(57, 29);
+            this.label8.Location = new System.Drawing.Point(102, 29);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(55, 20);
             this.label8.TabIndex = 34;
@@ -292,7 +303,7 @@
             // 
             this.label9.AutoSize = true;
             this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.Location = new System.Drawing.Point(323, 29);
+            this.label9.Location = new System.Drawing.Point(393, 29);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(71, 20);
             this.label9.TabIndex = 35;
@@ -302,7 +313,7 @@
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.Location = new System.Drawing.Point(586, 29);
+            this.label10.Location = new System.Drawing.Point(704, 29);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(55, 20);
             this.label10.TabIndex = 36;
@@ -312,7 +323,7 @@
             // 
             this.lbl_risultato1.AutoSize = true;
             this.lbl_risultato1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_risultato1.Location = new System.Drawing.Point(5, 331);
+            this.lbl_risultato1.Location = new System.Drawing.Point(-5, 331);
             this.lbl_risultato1.Name = "lbl_risultato1";
             this.lbl_risultato1.Size = new System.Drawing.Size(64, 16);
             this.lbl_risultato1.TabIndex = 37;
@@ -352,7 +363,7 @@
             // 
             this.lbl_risultato5.AutoSize = true;
             this.lbl_risultato5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_risultato5.Location = new System.Drawing.Point(571, 331);
+            this.lbl_risultato5.Location = new System.Drawing.Point(565, 331);
             this.lbl_risultato5.Name = "lbl_risultato5";
             this.lbl_risultato5.Size = new System.Drawing.Size(64, 16);
             this.lbl_risultato5.TabIndex = 47;
@@ -768,13 +779,135 @@
             this.label56.TabIndex = 114;
             this.label56.Text = "|";
             // 
+            // lbl_risultato6
+            // 
+            this.lbl_risultato6.AutoSize = true;
+            this.lbl_risultato6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_risultato6.Location = new System.Drawing.Point(720, 331);
+            this.lbl_risultato6.Name = "lbl_risultato6";
+            this.lbl_risultato6.Size = new System.Drawing.Size(64, 16);
+            this.lbl_risultato6.TabIndex = 155;
+            this.lbl_risultato6.Text = "Risulato";
+            // 
+            // label60
+            // 
+            this.label60.AutoSize = true;
+            this.label60.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label60.Location = new System.Drawing.Point(705, 274);
+            this.label60.Name = "label60";
+            this.label60.Size = new System.Drawing.Size(139, 30);
+            this.label60.TabIndex = 154;
+            this.label60.Text = "Visualizza i cognomi\r\nin ordine crescente";
+            // 
+            // btn_invio7
+            // 
+            this.btn_invio7.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_invio7.Location = new System.Drawing.Point(708, 423);
+            this.btn_invio7.Name = "btn_invio7";
+            this.btn_invio7.Size = new System.Drawing.Size(122, 23);
+            this.btn_invio7.TabIndex = 153;
+            this.btn_invio7.Text = "Invio";
+            this.btn_invio7.UseVisualStyleBackColor = true;
+            this.btn_invio7.Click += new System.EventHandler(this.btn_invio7_Click);
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.Location = new System.Drawing.Point(691, 387);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(11, 16);
+            this.label7.TabIndex = 152;
+            this.label7.Text = "|";
+            // 
+            // label11
+            // 
+            this.label11.AutoSize = true;
+            this.label11.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label11.Location = new System.Drawing.Point(691, 331);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(11, 16);
+            this.label11.TabIndex = 151;
+            this.label11.Text = "|";
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label12.Location = new System.Drawing.Point(691, 360);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(11, 16);
+            this.label12.TabIndex = 150;
+            this.label12.Text = "|";
+            // 
+            // label18
+            // 
+            this.label18.AutoSize = true;
+            this.label18.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label18.Location = new System.Drawing.Point(691, 298);
+            this.label18.Name = "label18";
+            this.label18.Size = new System.Drawing.Size(11, 16);
+            this.label18.TabIndex = 149;
+            this.label18.Text = "|";
+            // 
+            // label19
+            // 
+            this.label19.AutoSize = true;
+            this.label19.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label19.Location = new System.Drawing.Point(691, 258);
+            this.label19.Name = "label19";
+            this.label19.Size = new System.Drawing.Size(11, 16);
+            this.label19.TabIndex = 148;
+            this.label19.Text = "|";
+            // 
+            // label20
+            // 
+            this.label20.AutoSize = true;
+            this.label20.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label20.Location = new System.Drawing.Point(691, 448);
+            this.label20.Name = "label20";
+            this.label20.Size = new System.Drawing.Size(11, 16);
+            this.label20.TabIndex = 147;
+            this.label20.Text = "|";
+            // 
+            // label57
+            // 
+            this.label57.AutoSize = true;
+            this.label57.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label57.Location = new System.Drawing.Point(691, 423);
+            this.label57.Name = "label57";
+            this.label57.Size = new System.Drawing.Size(11, 16);
+            this.label57.TabIndex = 146;
+            this.label57.Text = "|";
+            // 
+            // label58
+            // 
+            this.label58.AutoSize = true;
+            this.label58.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label58.Location = new System.Drawing.Point(691, 230);
+            this.label58.Name = "label58";
+            this.label58.Size = new System.Drawing.Size(11, 16);
+            this.label58.TabIndex = 145;
+            this.label58.Text = "|";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoValidate = System.Windows.Forms.AutoValidate.EnablePreventFocusChange;
             this.BackColor = System.Drawing.SystemColors.ActiveBorder;
-            this.ClientSize = new System.Drawing.Size(710, 416);
+            this.ClientSize = new System.Drawing.Size(845, 459);
+            this.Controls.Add(this.lbl_risultato6);
+            this.Controls.Add(this.label60);
+            this.Controls.Add(this.btn_invio7);
+            this.Controls.Add(this.label7);
+            this.Controls.Add(this.label11);
+            this.Controls.Add(this.label12);
+            this.Controls.Add(this.label18);
+            this.Controls.Add(this.label19);
+            this.Controls.Add(this.label20);
+            this.Controls.Add(this.label57);
+            this.Controls.Add(this.label58);
             this.Controls.Add(this.label48);
             this.Controls.Add(this.label49);
             this.Controls.Add(this.label50);
@@ -918,6 +1051,17 @@
         private System.Windows.Forms.Label label54;
         private System.Windows.Forms.Label label55;
         private System.Windows.Forms.Label label56;
+        private System.Windows.Forms.Label lbl_risultato6;
+        private System.Windows.Forms.Label label60;
+        private System.Windows.Forms.Button btn_invio7;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Label label11;
+        private System.Windows.Forms.Label label12;
+        private System.Windows.Forms.Label label18;
+        private System.Windows.Forms.Label label19;
+        private System.Windows.Forms.Label label20;
+        private System.Windows.Forms.Label label57;
+        private System.Windows.Forms.Label label58;
     }
 }
 

@@ -17,7 +17,7 @@ namespace Conti_correnti
             InitializeComponent();
         }
         string[] nome = new string[] { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
-        int[] numero = new int[] { 11264, 99780, 00342, 03419, 34562, 09887, 02341 };
+        string[] numero = new string[] { "11264", " 99780", " 00342" , "03419" , "34562" , "09887" , "02341"  };
         int[] saldo = new int[] { 11534, -2345, 3451, 127, 45673, -13, 3452 };
         private void button1_Click(object sender, EventArgs e)
         {
@@ -55,39 +55,57 @@ namespace Conti_correnti
 
         private void btn_invio2_Click(object sender, EventArgs e)
         {
-            int nConto = Convert.ToInt32(txt_n1.Text);
-            bool trovato = false;
-
-            for (int i = 0; i < numero.Length; i++)
+            if (txt_n1.TextLength>0) 
             {
-                if (numero[i] == nConto)
+                String nConto = Convert.ToString(txt_n1.Text);
+                bool trovato = false;
+
+                for (int i = 0; i < numero.Length; i++)
                 {
-                    lbl_risultato1.Text = (nome[i] + "\n " + saldo[i]);
-                    trovato = true;
+                    if (numero[i] == nConto)
+                    {
+                        lbl_risultato1.Text = (nome[i] + "\n " + saldo[i]);
+                        trovato = true;
+                    }
+                }
+                if (trovato == false)
+                {
+                    MessageBox.Show("Numero di conto inesistente");
                 }
             }
-            if (trovato == false)
+            else 
             {
                 MessageBox.Show("Numero di conto inesistente");
             }
+            
+         
         }
         private void btn_invio3_Click(object sender, EventArgs e)
         {
-            string nCognome=txt_n2.Text;
-            bool trovato = false;
-
-            for (int i = 0; i < nome.Length; i++)
+            if (txt_n2.TextLength > 0)
             {
-                if (nome[i] == nCognome)
+                string nCognome = txt_n2.Text;
+                bool trovato = false;
+
+                for (int i = 0; i < nome.Length; i++)
                 {
-                    lbl_risultato2.Text = (numero[i] + "\n " + saldo[i]);
-                    trovato = true;
+                    if (nome[i] == nCognome)
+                    {
+                        lbl_risultato2.Text = (numero[i] + "\n " + saldo[i]);
+                        trovato = true;
+                    }
+                }
+                if (trovato == false)
+                {
+                    MessageBox.Show("Numero di conto inesistente");
                 }
             }
-            if (trovato == false)
+            else
             {
                 MessageBox.Show("Numero di conto inesistente");
             }
+            
+
         }
 
         private void btn_invio4_Click(object sender, EventArgs e)
@@ -134,5 +152,9 @@ namespace Conti_correnti
             lbl_risultato5.Text =Convert.ToString(media);
         }
 
+        private void btn_invio7_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
