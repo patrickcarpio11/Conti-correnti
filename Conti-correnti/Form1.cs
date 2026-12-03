@@ -151,8 +151,55 @@ namespace Conti_correnti
             media = somma / saldo.Length;
             lbl_risultato5.Text =Convert.ToString(media);
         }
+        private void button1_Click_1(object sender, EventArgs e)
+        {
+            if (string.IsNullOrEmpty(txt_mod1.Text)|| string.IsNullOrEmpty(txt_pos.Text))
+            {
+                MessageBox.Show("Inserisci tutti i dati");
+            }
+            else
+            {
+                int posizione = Convert.ToInt32(txt_pos.Text);
+                string nomenuovo = txt_mod1.Text;
 
-        private void btn_invio7_Click(object sender, EventArgs e)
+                nome[posizione]=nomenuovo;  
+            }
+
+          
+
+        }
+
+        private void btn_invio9_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrEmpty(txt_mod2.Text) || string.IsNullOrEmpty(txt_pos2.Text))
+            {
+                MessageBox.Show("Inserisci tutti i dati");
+            }
+            else
+            {
+                int posizione = Convert.ToInt32(txt_pos2.Text), Nnuovo = Convert.ToInt32(txt_mod2.Text); ;
+                
+
+                numero[posizione] = Convert.ToString(Nnuovo);
+            }
+        }
+
+        private void btn_invio10_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrEmpty(txt_mod3.Text) || string.IsNullOrEmpty(txt_pos3.Text))
+            {
+                MessageBox.Show("Inserisci tutti i dati");
+            }
+            else
+            {
+                int posizione = Convert.ToInt32(txt_pos3.Text), saldonuovo = Convert.ToInt32(txt_mod3.Text); ;
+
+
+                saldo[posizione] = saldonuovo;
+            }
+        }
+
+        private void lbl_risultato4_Click(object sender, EventArgs e)
         {
 
         }
