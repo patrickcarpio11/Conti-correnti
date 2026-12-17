@@ -17,11 +17,26 @@ namespace Conti_correnti
             InitializeComponent();
         }
         string[] nome = new string[] { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
-        string[] numero = new string[] { "11264", " 99780", " 00342" , "03419" , "34562" , "09887" , "02341"  };
+        string[] numero = new string[] { "11264", " 99780", " 00342", "03419", "34562", "09887", "02341" };
         int[] saldo = new int[] { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+
+        public struct Cliente
+        {
+            public string nome;
+            public string numero;
+            public int saldo;
+        }
+        Cliente c;
+
+        Cliente[] clienti = new Cliente[10];
+        int k=0; // indice arr clienti
+    
+
+
         private void button1_Click(object sender, EventArgs e)
         {
             lst_n1.Items.Clear();
+           
 
             for (int i = 0; i < nome.Length; i++)
             {
@@ -198,10 +213,18 @@ namespace Conti_correnti
                 saldo[posizione] = saldonuovo;
             }
         }
-
-        private void lbl_risultato4_Click(object sender, EventArgs e)
+        private void button1_Click_2(object sender, EventArgs e)
         {
+            
+            c.nome = textBox1.Text;
+            c.numero = "1";
+            c.saldo = 19943;
+            clienti[k] = c;
+            k++;
+           
 
+
+           
         }
     }
 }
